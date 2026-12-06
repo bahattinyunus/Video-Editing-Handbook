@@ -63,3 +63,7 @@ Bu rehber topluluk katkılarıyla büyümeyi hedeflemektedir. Eksik gördüğün
 ## ⚖️ Lisans
 
 Bu proje **MIT Lisansı** altında korunmaktadır. Daha fazla bilgi için [LICENSE](./LICENSE) dosyasına göz atın.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
